@@ -1,0 +1,47 @@
+description,category
+milk,groceries
+bread,groceries
+vegetables,groceries
+fruits,groceries
+rice,groceries
+oil,groceries
+atta,groceries
+sugar,groceries
+dal,groceries
+butter,groceries
+riksha,transport
+rickshaw fare,transport
+auto fare,transport
+auto riksha,transport
+ola cab,transport
+ola ride,transport
+uber moto,transport
+uber auto,transport
+cab fare,transport
+taxi charges,transport
+bus pass,transport
+bus ticket,transport
+metro ticket,transport
+local train ticket,transport
+train ticket,transport
+daily commute,transport
+office travel,transport
+petrol refill,transport
+bike fuel,transport
+car parking fee,transport
+pizza,food
+burger,food
+pasta,food
+biryani,food
+sandwich,food
+tea,food
+coffee,food
+vada pav,food
+momos,food
+fried rice,food
+electricity bill,utilities
+water bill,utilities
+internet recharge,utilities
+mobile recharge,utilities
+gas bill,utilities
+house maintenance,utilities
